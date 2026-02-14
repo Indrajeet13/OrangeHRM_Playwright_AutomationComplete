@@ -1,0 +1,26 @@
+{
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidUser": {
+    "username": "Admin11",
+    "password": "wrong123"
+  },
+  "url": "https://opensource-demo.orangehrmlive.com/",
+  
+  "addEmployeeDetails": {
+    "firstname": "ABC",
+    "middlename": "S",
+    "lastname": "XYZ"
+  },
+
+  "searchEmployeeDetails": {
+    "employeeStatus": "Full-Time Probation",
+    "include": "Current Employees Only"
+  },
+
+  "editEmployeeByLastName": "1234"
+
+
+}
